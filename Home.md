@@ -28,6 +28,9 @@ We are extremely focused on security and that is why we open sourced the DEXbot 
 <br><br>
 # Getting started
 
+### [Read the Whitepaper](https://github.com/DEXbotLLC/DEXbot_Client/blob/main/DEXbot_White_Paper.pdf)
+
+
 ### Create an account
 - Click [here](https://www.dexbot.io) to get started by creating an account with DEXbot.
 
