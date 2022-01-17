@@ -8,7 +8,8 @@
   **<p align="center">The sidecar to your cryptocurrency wallet</p>**
 
   <h3 align="center">
-    <a href="https://dexbot.io"><strong>Create an account on DEXbot.io »</strong></a>
+    <a href="https://dexbot.io"><strong>Create an account on DEXbot.io »</strong></a><br><br>
+<a href="https://github.com/DEXbotLLC/DEXbot_Client/blob/main/DEXbot_White_Paper.pdf"><strong>Check out the Whitepaper »</strong></a>
   </h3>
 </div>
 <br>
