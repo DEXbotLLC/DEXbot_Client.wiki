@@ -29,18 +29,17 @@ We are extremely focused on security and that is why we open sourced the DEXbot 
 <br><br>
 # Getting started
 
-### Learn More
+**Check out the Whitepaper**
 - Click [here](https://github.com/DEXbotLLC/DEXbot_Client/blob/main/DEXbot_White_Paper.pdf) to read the WhitePaper
 
-
-### Create an account
+**Create an account**
 - Click [here](https://www.dexbot.io) to get started by creating an account with DEXbot.
 
-### Download the DEXbot Client
+**Download the DEXbot Client**
 - Click [here](https://github.com/DEXbotLLC/DEXbot_Client/wiki/2.-Installation) to download the DEXbot Client.
 
-### Check out the DEXbot Client application source code
+**Check out the DEXbot Client application source code**
 - Click [here](../../) to view the source code, with line by line comments!
 
-### Releases
+**Releases**
 - [View the latest](../releases/) binary file releases and download directly without the need to compile your own binary.
